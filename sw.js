@@ -1,4 +1,4 @@
-﻿const PREFIX="satoru-", SCOPE=self.registration.scope, CACHE=PREFIX+"v16.3.2:"+SCOPE;
+const PREFIX="satoru-", SCOPE=self.registration.scope, CACHE=PREFIX+"v16.3.9:"+SCOPE;
 const SHELL=["./","./index.html","./manifest.webmanifest","./icon-192.png","./icon-512.png"];
 const index=new URL("./index.html",SCOPE).href;
 self.addEventListener("install",event=>{
@@ -34,3 +34,7 @@ self.addEventListener("fetch",event=>{
     }catch(error){return await fallback()||Response.error()}
   })());
 });
+
+
+
+
